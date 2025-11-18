@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #555599, #141d36, #0f0909);
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 80px;
+    height: 100vh;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 17.5px;
+    
+    /* --- Frame harmonisée avec le gradient --- */
+    background: #141d36d9; /* Couleur proche du gradient, semi-transparente */
+    padding: 40px 60px;
+    border: solid 3px rgba(0, 0, 0, 0.2); /* Bordure subtile et lumineuse */
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6); /* Ombre plus naturelle sur le gradient */
+    backdrop-filter: blur(10px);
+}
+
+
+h1 {
+    font-size: 55px;
+    margin: 0;
+    color: white;
+    text-shadow: 2px 2px 6px #000000;
+}
+
+h3 {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #fff;
+    text-shadow: 2px 2px 6px #000000;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+.btn {
+    width: 400px;
+    max-width: 450px;
+    padding: 25px 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffffff;                  /* Texte sombre pour lisibilité */
+    background: #2f3c619f;             /* Fond clair mais neutre */
+    border: 3px solid #000000;          /* Bordure subtile, foncée pour contraste */
+    border-radius: 25px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); /* Ombre douce sur le bouton */
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-align: center;
+}
+
+.btn:hover {
+    color: #000000;
+    background: #c8c8d0;             /* Fond légèrement plus foncé au hover */
+    border-color: #888;              /* Bordure légèrement plus claire */
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3), 
+                0 0 35px rgba(105, 105, 105, 0.4), 
+                0 0 60px rgba(0, 0, 0, 0.6); /* Ombre plus prononcée */
+    transform: scale(1.03);          /* Légère élévation */
+}
